@@ -69,7 +69,7 @@
 ###  Latest Repositories
 <!-- updated automatically every 6 hours by .github/workflows/update-readme.yml -->
 <!-- REPOS:START -->
-| Repository | Description | Language | ⭐ | Updated |
+| Repository | Description | Language | Updated |
 |---|---|---|---|---|
 | [**MedTrustGraph**](https://github.com/Kamrul01685/MedTrustGraph) | A temporal graph and machine learning framework for trustworthy healthcare AI. | — | 0 | 84 days ago |
 | [**NYC-Capital-Projects**](https://github.com/Kamrul01685/NYC-Capital-Projects) | Public Building vs. Infrastructure Classification | — | 0 | 88 days ago |
@@ -79,7 +79,7 @@
 | [**IMDB_sentimental_Analytics-**](https://github.com/Kamrul01685/IMDB_sentimental_Analytics-) |  IMDb ratings and box-office  sales | — | 1 | 421 days ago |
 <!-- REPOS:END -->
 
-### ⚡ Recent Activity
+### Recent Activity
 <!-- ACTIVITY:START -->
 _No recent public activity._
 <!-- ACTIVITY:END -->
@@ -88,7 +88,7 @@ _No recent public activity._
 
 ###  Selected Publications
 
-📚 Full list and citations on [**Google Scholar**](https://scholar.google.com/citations?hl=en&user=wUDXgBwAAAAJ) · [**ORCID**](https://orcid.org/0000-0001-8291-4970).
+Full list and citations on [**Google Scholar**](https://scholar.google.com/citations?hl=en&user=wUDXgBwAAAAJ) · [**ORCID**](https://orcid.org/0000-0001-8291-4970).
 
 - **ConvNeXt-KAN**: Kolmogorov-Arnold Network head for Alzheimer's staging from brain MRI. *Frontiers in AI*, 2026 · [DOI](https://doi.org/10.3389/frai.2026.1903281)
 - **Generative AI for Early Disease Detection**: Hybrid ViT-CNN with multi-head attention. *JISEM*, 2026 · [DOI](https://doi.org/10.52783/jisem.v11i2s.14462)

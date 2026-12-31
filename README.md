@@ -69,14 +69,14 @@
 ###  Latest Repositories
 <!-- updated automatically every 6 hours by .github/workflows/update-readme.yml -->
 <!-- REPOS:START -->
-| Repository | Description | Language | Updated |
+| Repository | Description | Language | ⭐ | Updated |
 |---|---|---|---|---|
 | [**MedTrustGraph**](https://github.com/Kamrul01685/MedTrustGraph) | A temporal graph and machine learning framework for trustworthy healthcare AI. | — | 0 | 84 days ago |
 | [**NYC-Capital-Projects**](https://github.com/Kamrul01685/NYC-Capital-Projects) | Public Building vs. Infrastructure Classification | — | 0 | 88 days ago |
-| [**Hybrid-healthcare-disease-detection**](https://github.com/Kamrul01685/Hybrid-healthcare-disease-detection) | A machine-learning framework combining clinical text and structured patient data for early disease detection. | Jupyter Notebook | 1 | 144 days ago |
-| [**lkll**](https://github.com/Kamrul01685/lkll) |  | — | 1 | 419 days ago |
-| [**IMDB_sentimental_Analytics**](https://github.com/Kamrul01685/IMDB_sentimental_Analytics) |  | Jupyter Notebook | 1 | 421 days ago |
-| [**IMDB_sentimental_Analytics-**](https://github.com/Kamrul01685/IMDB_sentimental_Analytics-) |  IMDb ratings and box-office  sales | — | 1 | 421 days ago |
+| [**Hybrid-healthcare-disease-detection**](https://github.com/Kamrul01685/Hybrid-healthcare-disease-detection) | A machine-learning framework combining clinical text and structured patient data for early disease detection. | Jupyter Notebook | 1 | 145 days ago |
+| [**lkll**](https://github.com/Kamrul01685/lkll) |  | — | 1 | 420 days ago |
+| [**IMDB_sentimental_Analytics**](https://github.com/Kamrul01685/IMDB_sentimental_Analytics) |  | Jupyter Notebook | 1 | 422 days ago |
+| [**IMDB_sentimental_Analytics-**](https://github.com/Kamrul01685/IMDB_sentimental_Analytics-) |  IMDb ratings and box-office  sales | — | 1 | 422 days ago |
 <!-- REPOS:END -->
 
 ### Recent Activity
@@ -131,7 +131,7 @@ Full list and citations on [**Google Scholar**](https://scholar.google.com/citat
 </div>
 
 <!-- LAST-UPDATED:START -->
-<p align="center"><sub>🔄 Auto-updated Dec 30, 2026 19:29 UTC</sub></p>
+<p align="center"><sub>🔄 Auto-updated Dec 31, 2026 06:16 UTC</sub></p>
 <!-- LAST-UPDATED:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=110&section=footer" width="100%"/>

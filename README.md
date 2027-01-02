@@ -131,7 +131,7 @@ Full list and citations on [**Google Scholar**](https://scholar.google.com/citat
 </div>
 
 <!-- LAST-UPDATED:START -->
-<p align="center"><sub>🔄 Auto-updated Jan 02, 2027 06:06 UTC</sub></p>
+<p align="center"><sub>🔄 Auto-updated Jan 02, 2027 13:39 UTC</sub></p>
 <!-- LAST-UPDATED:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=110&section=footer" width="100%"/>
